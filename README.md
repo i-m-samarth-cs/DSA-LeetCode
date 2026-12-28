@@ -62,6 +62,7 @@
 | [3737-count-subarrays-with-majority-element-i](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,6 +265,7 @@
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/i-m-samarth-cs/DSA-LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
